@@ -4,8 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Privacy Policy for SamVibhag, a group expense-splitting and expense-tracking application.">
-  <title>Privacy Policy | SamVibhag</title>
+  <meta name="description" content="SamVibhag Privacy Policy, account deletion instructions, and data deletion requests.">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy & Account Deletion | SamVibhag</title>
 
   <style>
     :root {
@@ -21,6 +22,10 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
@@ -31,8 +36,8 @@
 
     header {
       background: var(--primary);
-      color: white;
-      padding: 38px 20px;
+      color: #ffffff;
+      padding: 42px 20px;
       text-align: center;
     }
 
@@ -44,6 +49,27 @@
     header p {
       margin: 0;
       opacity: 0.95;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 14px 20px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav a {
+      color: var(--primary);
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
     }
 
     main {
@@ -58,12 +84,15 @@
 
     h2 {
       color: var(--primary);
-      margin-top: 30px;
-      font-size: 21px;
+      margin-top: 34px;
+      font-size: 22px;
+      line-height: 1.4;
+      scroll-margin-top: 20px;
     }
 
-    h2:first-of-type {
-      margin-top: 24px;
+    h3 {
+      margin-top: 22px;
+      font-size: 17px;
     }
 
     p, li {
@@ -80,10 +109,41 @@
       font-size: 14px;
     }
 
+    .notice {
+      margin: 22px 0;
+      padding: 18px 20px;
+      background: #f2edff;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+    }
+
+    .notice p {
+      margin: 6px 0;
+    }
+
+    .email-button {
+      display: inline-block;
+      margin: 10px 0;
+      padding: 12px 20px;
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .email-button:hover {
+      opacity: 0.9;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
-      padding: 20px;
+      padding: 22px;
+      font-size: 13px;
+    }
+
+    footer p {
       font-size: 13px;
     }
   </style>
@@ -92,175 +152,281 @@
 <body>
   <header>
     <h1>SamVibhag</h1>
-    <p>Privacy Policy</p>
+    <p>Privacy Policy &amp; Account Deletion</p>
   </header>
 
+  <nav aria-label="Page navigation">
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#account-deletion">Account Deletion</a>
+    <a href="#data-deletion">Data Deletion</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
   <main>
-    <p class="updated"><strong>Last updated:</strong> October 20, 2026</p>
-
-    <p>
-      This Privacy Policy explains how SamVibhag ("we", "our", or "the app")
-      handles information when you use our mobile application for managing
-      group expenses, tracking spending, and calculating shared costs.
+    <p class="updated">
+      <strong>Last updated:</strong> October 20, 2026
     </p>
 
-    <h2>1. Information We May Collect</h2>
-    <p>
-      Depending on the features you use, SamVibhag may process the following
-      categories of information:
-    </p>
-    <ul>
-      <li>
-        <strong>Account information:</strong> Information associated with
-        your account, such as your email address and authentication
-        identifiers, when you register or sign in.
-      </li>
-      <li>
-        <strong>Expense and group information:</strong> Group names,
-        descriptions, expense amounts, expense descriptions, participant
-        details, split calculations, and settlement information that you enter.
-      </li>
-      <li>
-        <strong>App and diagnostic information:</strong> Technical information
-        or crash diagnostics that may be processed by the services integrated
-        into the app.
-      </li>
-      <li>
-        <strong>Advertising information:</strong> Advertising identifiers,
-        device information, and ad interaction data may be processed by
-        Google Mobile Ads or its partners when ads are enabled.
-      </li>
-    </ul>
-    <p>
-      The specific information processed depends on the features enabled and
-      the permissions you grant. We do not intentionally request access to
-      contacts, location, camera, or photos unless a feature requires it.
-    </p>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
 
-    <h2>2. How We Use Information</h2>
-    <p>Information may be used to:</p>
-    <ul>
-      <li>Create and manage your account.</li>
-      <li>Create groups and record shared expenses.</li>
-      <li>Calculate each participant's share and outstanding balances.</li>
-      <li>Synchronize information across supported app sessions or devices.</li>
-      <li>Maintain app security, troubleshoot errors, and improve reliability.</li>
-      <li>Display advertisements where advertising is enabled.</li>
-      <li>Respond to support requests and comply with applicable laws.</li>
-    </ul>
+      <p>
+        This Privacy Policy explains how SamVibhag ("we", "our", or "the app")
+        handles information when you use our mobile application for managing
+        group expenses, tracking spending, and calculating shared costs.
+      </p>
 
-    <h2>3. Firebase Services</h2>
-    <p>
-      SamVibhag uses Google Firebase services for app functionality, which
-      may include Firebase Authentication and Cloud Firestore. Information
-      required for authentication and app features may be processed or stored
-      using these services.
-    </p>
-    <p>
-      Google's processing of information is subject to its own terms and
-      privacy policies. For more information, visit
-      <a href="https://policies.google.com/privacy" target="_blank"
-         rel="noopener noreferrer">Google's Privacy Policy</a>.
-    </p>
+      <h2>1. Information We May Collect</h2>
+      <p>
+        Depending on the features you use, SamVibhag and its integrated
+        services may process the following categories of information:
+      </p>
 
-    <h2>4. Advertising and Third-Party Services</h2>
-    <p>
-      SamVibhag may use Google Mobile Ads to display advertisements.
-      Google and its advertising partners may process device identifiers,
-      IP address, approximate location inferred from IP address, ad
-      interactions, and other information as described in their policies
-      and settings.
-    </p>
-    <p>
-      You can learn more about how Google uses information from apps that
-      use its services at
-      <a href="https://policies.google.com/technologies/partner-sites"
-         target="_blank" rel="noopener noreferrer">
-        How Google uses information from sites or apps that use its services
-      </a>.
-    </p>
-    <p>
-      Third-party services operate under their own privacy policies. We do
-      not control the independent practices of those providers.
-    </p>
+      <ul>
+        <li>
+          <strong>Account information:</strong> Email address, authentication
+          identifiers, and information associated with your account when you
+          register using email and password or Google Sign-In.
+        </li>
+        <li>
+          <strong>Expense and group information:</strong> Group names,
+          descriptions, expense amounts, expense descriptions, participant
+          details, expense splits, and settlement information you enter.
+        </li>
+        <li>
+          <strong>App and diagnostic information:</strong> Technical
+          information, performance information, or crash diagnostics that
+          may be processed by services integrated into the app.
+        </li>
+        <li>
+          <strong>Advertising information:</strong> Advertising identifiers,
+          device information, IP address, and ad interaction data may be
+          processed by Google Mobile Ads and its partners when advertising
+          is enabled.
+        </li>
+      </ul>
 
-    <h2>5. Data Sharing</h2>
-    <p>
-      We do not sell your personal information. Information may be processed
-      by service providers that support authentication, data storage,
-      diagnostics, and advertising. Information may also be disclosed when
-      required by law or when necessary to protect the rights, safety, and
-      security of users or the service.
-    </p>
-    <p>
-      Group and expense information may be visible to other participants
-      according to the sharing and access permissions implemented in the app.
-      Do not enter information into a group unless you are comfortable
-      sharing it with its authorized participants.
-    </p>
+      <p>
+        The specific information processed depends on the features you use
+        and the services enabled in the app. We do not intentionally request
+        access to contacts, location, camera, or photos unless a feature
+        requires it.
+      </p>
 
-    <h2>6. Data Retention and Security</h2>
-    <p>
-      Information is retained for as long as necessary to provide the
-      relevant features, maintain legitimate records, resolve disputes,
-      or meet legal obligations. Retention periods may vary depending on
-      the type of information and the services used.
-    </p>
-    <p>
-      We use reasonable measures intended to protect information. However,
-      no electronic storage or transmission method can be guaranteed to
-      be completely secure.
-    </p>
+      <h2>2. How We Use Information</h2>
+      <p>Information may be used to:</p>
+      <ul>
+        <li>Create and manage user accounts.</li>
+        <li>Authenticate users through supported sign-in methods.</li>
+        <li>Create groups and record shared expenses.</li>
+        <li>Calculate participants' shares and outstanding balances.</li>
+        <li>Synchronize information through supported app services.</li>
+        <li>Maintain app security and troubleshoot technical problems.</li>
+        <li>Display advertisements where advertising is enabled.</li>
+        <li>Respond to support requests and comply with applicable laws.</li>
+      </ul>
 
-    <h2>7. Your Choices and Data Deletion</h2>
-    <p>
-      You should avoid entering unnecessary sensitive information into
-      expense descriptions or group records. You may be able to edit or
-      delete information through the app's available features.
-    </p>
-    <p>
-      To request account deletion or deletion of personal information
-      associated with your account, contact us using the email address
-      below. We may need to verify your request. Some information may be
-      retained where required by law or for legitimate security purposes.
-    </p>
-    <p>
-      If you can create an account in SamVibhag, ensure that a working
-      account-deletion process or a clearly accessible deletion request
-      method is available to users.
-    </p>
+      <h2>3. Firebase Services</h2>
+      <p>
+        SamVibhag uses Google Firebase services for app functionality,
+        which may include Firebase Authentication and Cloud Firestore.
+        Information required for account authentication and app features
+        may be processed or stored using these services.
+      </p>
 
-    <h2>8. Children's Privacy</h2>
-    <p>
-      SamVibhag is not intended to knowingly collect personal information
-      from children in circumstances where parental consent is required.
-      If you believe a child has provided personal information inappropriately,
-      contact us so that we can review the request.
-    </p>
+      <p>
+        For more information about Google's privacy practices, visit
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Google's Privacy Policy
+        </a>.
+      </p>
 
-    <h2>9. Changes to This Policy</h2>
-    <p>
-      We may update this Privacy Policy when the app's features, services,
-      or legal requirements change. The revised policy will be published
-      on this page with an updated revision date.
-    </p>
+      <h2>4. Advertising and Third-Party Services</h2>
+      <p>
+        SamVibhag may use Google Mobile Ads to display advertisements.
+        Google and its advertising partners may process device identifiers,
+        IP address, ad interactions, and other information according to
+        their policies and settings.
+      </p>
 
-    <h2>10. Contact Us</h2>
-    <p>
-      If you have questions about this Privacy Policy or wish to request
-      deletion of your data, contact:
-    </p>
-    <p>
-      <strong>App:</strong> SamVibhag<br>
-      <strong>Developer:</strong> Neel Savsani<br>
-      <strong>Email:</strong>
-      <a href="mailto:neelsavsani7@example.com">neelsavsani7@example.com</a>
-    </p>
+      <p>
+        Learn more at
+        <a href="https://policies.google.com/technologies/partner-sites"
+           target="_blank" rel="noopener noreferrer">
+          How Google uses information from apps that use its services
+        </a>.
+      </p>
+
+      <p>
+        Third-party services operate under their own privacy policies.
+        Their data practices are governed by their respective terms and
+        policies.
+      </p>
+
+      <h2>5. Data Sharing</h2>
+      <p>
+        We do not sell personal information. Information may be processed
+        by service providers that support authentication, data storage,
+        diagnostics, and advertising. Information may also be disclosed
+        when required by law or when necessary to protect users, the service,
+        or applicable legal rights.
+      </p>
+
+      <p>
+        Group and expense information may be visible to other participants
+        according to the app's implemented sharing and access permissions.
+        Do not enter information into a group unless you are comfortable
+        sharing it with authorized participants.
+      </p>
+
+      <h2>6. Data Retention and Security</h2>
+      <p>
+        Information is retained for as long as necessary to provide the
+        relevant features, process deletion requests, maintain legitimate
+        records, resolve disputes, or meet legal obligations. Retention
+        periods may vary by information type and service.
+      </p>
+
+      <p>
+        We use reasonable measures intended to protect information.
+        However, no electronic storage or transmission method can be
+        guaranteed to be completely secure.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        SamVibhag is not intended to knowingly collect personal information
+        from children in circumstances where parental consent is required.
+        If you believe a child has provided personal information
+        inappropriately, contact us so we can review the request.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy when app features, services,
+        or legal requirements change. The updated policy will be published
+        on this page with a revised date.
+      </p>
+    </section>
+
+    <section id="account-deletion">
+      <h2>Account Deletion</h2>
+
+      <p>
+        Users of SamVibhag can request deletion of their accounts and
+        associated personal data by contacting the developer by email.
+        An in-app account deletion option is not currently available.
+      </p>
+
+      <div class="notice">
+        <h3>How to request account deletion</h3>
+        <ol>
+          <li>
+            Send an email to
+            <a href="mailto:neelsavsani7@gmail.com">
+              neelsavsani7@gmail.com
+            </a>.
+          </li>
+          <li>
+            Use the subject line
+            <strong>SamVibhag Account Deletion Request</strong>.
+          </li>
+          <li>
+            Send the request from the email address associated with your
+            SamVibhag account, where possible.
+          </li>
+          <li>
+            Include that you want your SamVibhag account and associated
+            personal data deleted.
+          </li>
+        </ol>
+
+        <a class="email-button"
+           href="mailto:neelsavsani7@gmail.com?subject=SamVibhag%20Account%20Deletion%20Request">
+          Request Account Deletion
+        </a>
+      </div>
+
+      <h3>What happens after a request?</h3>
+      <p>
+        We will review the request and may contact you to verify that you
+        own the account. After verification, we will process the request
+        and delete the account and associated personal data within a
+        reasonable period, subject to applicable legal obligations.
+      </p>
+
+      <h3>What data may be deleted?</h3>
+      <p>
+        Depending on the account and the app's data structure, deletion may
+        include account authentication information, profile information,
+        group and expense records associated with the account, and other
+        personal data linked to the account where deletion is applicable.
+      </p>
+
+      <p>
+        Information that must be retained to meet legal obligations,
+        resolve disputes, or protect against fraud may be retained for the
+        required period. Any such retention will be limited to the relevant
+        purpose.
+      </p>
+
+      <p>
+        Please note that information previously shared with other group
+        participants may have been seen or recorded by those participants.
+        We will handle data under our control according to this policy and
+        applicable requirements.
+      </p>
+    </section>
+
+    <section id="data-deletion">
+      <h2>Request Deletion of Personal Data</h2>
+
+      <p>
+        If you want to request deletion of personal data without requesting
+        deletion of your entire SamVibhag account, email
+        <a href="mailto:neelsavsani7@gmail.com">
+          neelsavsani7@gmail.com
+        </a>
+        with the subject
+        <strong>SamVibhag Data Deletion Request</strong>.
+      </p>
+
+      <p>
+        Describe the data you want deleted. We will review whether the
+        requested data can be deleted separately while retaining your
+        account and other necessary information. We may ask for information
+        to verify your identity before processing the request.
+      </p>
+
+      <p>
+        A request to delete specific data may not be possible for every
+        type of information. If data cannot be deleted separately, we will
+        explain the available options.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+
+      <p>
+        For privacy questions, account deletion, or data deletion requests,
+        contact:
+      </p>
+
+      <p>
+        <strong>App:</strong> SamVibhag<br>
+        <strong>Developer:</strong> Neel Savsani<br>
+        <strong>Email:</strong>
+        <a href="mailto:neelsavsani7@gmail.com">
+          neelsavsani7@gmail.com
+        </a>
+      </p>
+    </section>
   </main>
 
   <footer>
-    &copy; 2026 SamVibhag. All rights reserved.
+    <p>&copy; 2026 SamVibhag. All rights reserved.</p>
   </footer>
 </body>
 </html>
-
